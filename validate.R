@@ -158,8 +158,10 @@ require_plant_failure <- function(capture, name) {
 }
 # R's copy-on-modify semantics leave the archived fixed capture unchanged.
 planted <- archived$fixed
-# Plant on the largest tau_s: |app - R|/max(1, |R|) then equals 1e-8, ten times the 1e-9 tolerance.
-id <- significant_ids[which.max(vapply(significant_ids, function(i) fresh$reference[[i]]$priorSD, 0))]
+# Plant on the largest assessable tau_s (exact-tie inputs excluded): |app - R|/max(1, |R|) then equals 1e-8, ten times
+# the 1e-9 tolerance.
+p1_ids <- setdiff(significant_ids, results$fixed$tie_ids)
+id <- p1_ids[which.max(vapply(p1_ids, function(i) fresh$reference[[i]]$priorSD, 0))]
 sd <- planted$captures[[id]]$result$sceptical$priorSD
 if (!is.numeric(sd) || length(sd) != 1L || !is.finite(sd) || sd <= 0) {
   stop("P1 requires a finite positive priorSD", call. = FALSE)
