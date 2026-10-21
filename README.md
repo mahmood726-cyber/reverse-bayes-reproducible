@@ -69,7 +69,7 @@ The inventory has sorted file keys and includes all files, including hidden file
 |---|---|
 | When the sceptical prior SD was at least ten times the effect, the statement described it as `≪ the effect`, reversing its meaning. | Report a three-significant-figure multiple, such as "11.3 times the effect"; below ten times, retain the percentage description. |
 | A refused nonpositive ratio input could leave the previous analysis statement visible after the table was hidden. | Route refusals through a common handler that clears the statement and hides the table. |
-| The critical value z_α (Acklam approximation + one Halley step with a ~1e-13 erfc) was up to ~5 ulp from R's qnorm: significance flipped at p = α, and near the boundary τ_s was up to 2.3 × 10⁻⁹ (relative) off. | Wichura's AS241, as in R's qnorm (z_α bit-identical to R on every corpus α). |
+| The critical value z_α (Acklam approximation + one Halley step with a ~1e-13 erfc) differed from R's qnorm by up to 2.4 × 10⁻¹⁵ (relative; 1–15 ulp) at α = 0.005–0.1 and 1.4 × 10⁻¹⁴ at α = 10⁻⁴: significance flipped at p = α, and near the boundary τ_s² was up to 2.3 × 10⁻⁹ (relative) off. | Wichura's AS241, as in R's qnorm (z_α bit-identical to R on every corpus α). |
 
 The first two were fixed in `b6b0e07`, the third in `f25727c` (tests first: logs/pytest_qnorm_before_fix.log, after_fix.log).
 
