@@ -1,0 +1,35 @@
+.........FF..                                                            [100%]
+================================== FAILURES ===================================
+_______________________ test_qnorm_matches_r_to_one_ulp _______________________
+
+    def test_qnorm_matches_r_to_one_ulp():
+        got = _run("[" + ",".join(f"RB._qnorm({p!r})" for p, _ in QNORM_R) + "]")
+        for (p, want), x in zip(QNORM_R, got):
+>           assert abs(x - want) <= math.ulp(want if want else 1.0), (p, x, want)
+E           AssertionError: (0.6, 0.2533471031357999, 0.2533471031357998)
+E           assert 1.1102230246251565e-16 <= 5.551115123125783e-17
+E            +  where 1.1102230246251565e-16 = abs((0.2533471031357999 - 0.2533471031357998))
+E            +  and   5.551115123125783e-17 = <built-in function ulp>(0.2533471031357998)
+E            +    where <built-in function ulp> = math.ulp
+
+allmeta\tests\test_reverse_bayes.py:142: AssertionError
+_ test_prior_sd_near_significance_boundary[0.005-2.8070365753775794-707.1066044346665] _
+
+alpha = 0.005, z = 2.8070365753775794, tau = 707.1066044346665
+
+    @pytest.mark.parametrize("alpha,z,tau", [
+        (0.005, 2.8070365753775794, 707.10660443466645),   # |z| = z_a (1 + 1e-6): R values
+        (0.01, 2.5758318793782031, 707.10660446268753),
+    ])
+    def test_prior_sd_near_significance_boundary(alpha, z, tau):
+        a = _run(f"RB.analyze({z!r}, 1.0, {{alpha:{alpha}}})")
+>       assert math.isclose(a["sceptical"]["priorSD"], tau, rel_tol=1e-9)
+E       assert False
+E        +  where False = <built-in function isclose>(707.1066052715785, 707.1066044346665, rel_tol=1e-09)
+E        +    where <built-in function isclose> = math.isclose
+
+allmeta\tests\test_reverse_bayes.py:151: AssertionError
+=========================== short test summary info ===========================
+FAILED allmeta\tests\test_reverse_bayes.py::test_qnorm_matches_r_to_one_ulp
+FAILED allmeta\tests\test_reverse_bayes.py::test_prior_sd_near_significance_boundary[0.005-2.8070365753775794-707.1066044346665]
+2 failed, 11 passed in 1.22s

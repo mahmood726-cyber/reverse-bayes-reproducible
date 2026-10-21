@@ -1,0 +1,9 @@
+{
+ "commit": "1cb3f8409c7af75ed41f7e1811f9c502f900fc79",
+ "files": {
+  "reverse-bayes/index.html": "728e3245a35dfb6d559735d26a29e7bf273b0ce2c11f85e8b7108e762f65885b",
+  "shared/build-info.js": "232a5a903b1fcc451fede886d11688a80c0dce736d60a3613cc8ef5d41c94668",
+  "shared/reverse-bayes.js": "7a570caa72aead80f26c8b18cd6e42f4cc186f2b8700faa49c73321588160d74",
+  "shared/forced-colors.css": "a26b396b0b5b683ea06fca129855e3aba34805348e2d8d4e811ef74b44f5e96e"
+ }
+}
