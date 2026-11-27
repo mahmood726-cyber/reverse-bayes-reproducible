@@ -12,7 +12,7 @@ All 38 pre-registered failures of the corrected page lie in three exact-tie inpu
 |z|/z_α − 1 ≈ 10⁻¹⁶), where the sceptical prior SD τ_s (≈ 5–7 × 10⁷) has no correct digit in double precision in any formula.
 PREREG deviation 4 (post hoc, labelled as such) marks those 45 τ_s-dependent checks "not assessable"; the tie set is defined from R.
 
-Upstream repository: https://github.com/mahmood726-cyber/allmeta. The original page is release **v1.8.0**, commit `1cb3f8409c7af75ed41f7e1811f9c502f900fc79`. The corrected page is branch `f1000/p26-reverse-bayes`, commit `f25727cffd8aab2b6d9c12962c141173ae3344a5` (first correction `b6b0e0734adb6221a1012c63a6869d720e114562`), not yet merged at archive preparation time. Each snapshot has its own MANIFEST.json. The next allmeta release is pending: <ALLMETA_RELEASE>; DOI <ALLMETA_RELEASE_DOI>.
+Upstream repository: https://github.com/mahmood726-cyber/allmeta. The original page is release **v1.8.0**, commit `1cb3f8409c7af75ed41f7e1811f9c502f900fc79`. The corrected page is branch `f1000/p26-reverse-bayes`, commit `f25727cffd8aab2b6d9c12962c141173ae3344a5` (first correction `b6b0e0734adb6221a1012c63a6869d720e114562`), not yet merged at archive preparation time. Each snapshot has its own MANIFEST.json. The corrected page is in allmeta release v1.10.0, https://github.com/mahmood726-cyber/allmeta/releases/tag/v1.10.0; DOI 10.5281/zenodo.24515927.
 
 ## What is validated
 
